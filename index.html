@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: hsl(0, 0%, 95%);
+      margin: 0;
+      padding: 2rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    .card {
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+      background: #fff;
+    }
+
+    
+    .purple { background: hsl(263, 55%, 52%); color: white; }
+    .gray { background: hsl(217, 19%, 35%); color: white; }
+    .dark { background: hsl(219, 29%, 14%); color: white; }
+    .white { background: white; color: hsl(219, 29%, 14%); }
+
+    .card h4 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: bold;
+    }
+    .card span {
+      font-size: 0.8rem;
+      opacity: 0.8;
+    }
+    .card p {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .quote {
+      font-size: 1.2rem;
+      font-weight: bold;
+      line-height: 1.4;
+    }
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="testimonials">
+    
+    <div class="card purple">
+      <h4>Daniel Clifford</h4>
+      <span>Verified Graduate</span>
+      <p class="quote">I received a job offer mid-course, and the subjects I learned were current</p>
+      <p>“ I was an EMT for many years before I joined the bootcamp. working as a Software Engineer at a VR startup. ”</p>
+    </div>
+
+    <div class="card gray">
+      <h4>Jonathan Walters</h4>
+      <span>Verified Graduate</span>
+      <p class="quote">The team was very supportive and kept me motivated</p>
+      <p>“ I started as a total newbie with virtually no coding skills. This was one of the best investments I have made in myself. ”</p>
+    </div>
+
+    <div class="card white">
+      <h4>Jeanette Harmon</h4>
+      <span>Verified Graduate</span>
+      <p class="quote">An overall wonderful and rewarding experience</p>
+      <p>“ Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living while doing something I love. ”</p>
+    </div>
+
+    <div class="card dark">
+      <h4>Patrick Abrams</h4>
+      <span>Verified Graduate</span>
+      <p class="quote">Awesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them and learning from their experiences was easy.</p>
+      <p>“ The staff seemed genuinely concerned about my progress which I find refreshing... You will get the personal attention you need from an incredible community of smart and amazing people. ”</p>
+    </div>
+
+    <div class="card white">
+      <h4>Kira Whittle</h4>
+      <span>Verified Graduate</span>
+      <p class="quote">Such a life-changing experience. Highly recommended!</p>
+      <p>“ Before joining the bootcamp, I have never written a line of code. I needed structure... It certainly helped me land a job as a full-stack developer after receiving multiple offers. 100% recommend! ”</p>
+    </div>
+
+  </div>
+</body>
+</html>

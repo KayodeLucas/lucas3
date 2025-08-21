@@ -1,0 +1,94 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: hsl(0, 0%, 95%);
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonials {
+    
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1.5rem;
+  max-width: 1100px;
+  width: 100%;
+}
+
+
+.card {
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+  background: #fff;
+}
+.card p {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.quote {
+  font-size: 1.2rem;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.6);
+}
+.profile h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+.profile span {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+
+.purple { background: hsl(263, 55%, 52%); color: white; }
+.gray   { background: hsl(217, 19%, 35%); color: white; }
+.dark   { background: hsl(219, 29%, 14%); color: white; }
+.white  { background: white; color: hsl(219, 29%, 14%); }
+
+
+.daniel   { grid-column: 1 / span 2; grid-row: 1; }
+.jonathan { grid-column: 3;          grid-row: 1; }
+.kira     { grid-column: 4;          grid-row: 1 / span 2; }
+.jeanette { grid-column: 1;          grid-row: 2; }
+.patrick  { grid-column: 2 / span 2; grid-row: 2; }
+
+
+@media (max-width: 900px) {
+  .testimonials {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+  .daniel   { grid-column: 1 / span 2; }
+  .jonathan { grid-column: 1; }
+  .jeanette { grid-column: 2; }
+  .patrick  { grid-column: 1 / span 2; }
+  .kira     { grid-column: 1 / span 2; }
+}
+
+@media (max-width: 600px) {
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+  .daniel, .jonathan, .jeanette, .patrick, .kira {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
